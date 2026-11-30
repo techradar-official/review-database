@@ -81252,6 +81252,42 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/3wKzNuHWvvi9NuJR9ttpq5"
     },
     {
+        "Product":"Turtle Beach Command Series MC7",
+        "Rating":"3.0",
+        "Dateline":"2026-11-17",
+        "URL":"https:\/\/www.techradar.com\/computing\/mice\/turtle-beach-command-series-mc7-review",
+        "Categories":"Mice,Computing,Peripherals & Accessories",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/8KKb4cAns7UHAmR3XsbiVS"
+    },
+    {
+        "Product":"[FLAG] De'Longhi All-In-One Combination Coffee and Espresso Machine",
+        "Rating":"4.5",
+        "Dateline":"2026-11-16",
+        "URL":"https:\/\/www.techradar.com\/home\/coffee-machines\/delonghi-all-in-one-combination-coffee-and-espresso-machine-review",
+        "Categories":"Coffee Machines,Home,Small Appliances",
+        "Author":"Karen Freeman",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/AjddnhnoseofudeR4sLbGD"
+    },
+    {
+        "Product":"Jackery Jackery Explorer 2000 Plus v2",
+        "Rating":"3.5",
+        "Dateline":"2026-11-30",
+        "URL":"https:\/\/www.techradar.com\/pro\/jackery-explorer-2000-plus-v2-review-with-battery-pack-2000",
+        "Categories":"Pro",
+        "Author":"Jack Laurent",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/cFf3aacPvGGNjfbdajfB6U"
+    },
+    {
+        "Product":"[FLAG] Nintendo Pikmin 4 Switch 2 Edition + Dandori academy",
+        "Rating":"4.0",
+        "Dateline":"2026-11-29",
+        "URL":"https:\/\/www.techradar.com\/gaming\/pikmin-4-switch-2-edition-dandori-academy-review",
+        "Categories":"Gaming,Legend of Zelda",
+        "Author":"Josephine Watson",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/bBzaVwwsvBRrdNvthAhDcb"
+    },
+    {
         "Product":"Portable Power Stations",
         "Rating":"3.0",
         "Dateline":"2026-11-24",
@@ -81502,23 +81538,5 @@
         "Categories":"Smart Home,Home",
         "Author":"Derek Adams",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/NZDwQBT9jkWWUTuD7UGUuG"
-    },
-    {
-        "Product":"Turtle Beach Command Series MC7",
-        "Rating":"3.0",
-        "Dateline":"2026-11-17",
-        "URL":"https:\/\/www.techradar.com\/computing\/mice\/turtle-beach-command-series-mc7-review",
-        "Categories":"Mice,Computing,Peripherals & Accessories",
-        "Author":"Harry Padoan",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/8KKb4cAns7UHAmR3XsbiVS"
-    },
-    {
-        "Product":"[FLAG] De'Longhi All-In-One Combination Coffee and Espresso Machine",
-        "Rating":"4.5",
-        "Dateline":"2026-11-16",
-        "URL":"https:\/\/www.techradar.com\/home\/coffee-machines\/delonghi-all-in-one-combination-coffee-and-espresso-machine-review",
-        "Categories":"Coffee Machines,Home,Small Appliances",
-        "Author":"Karen Freeman",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/AjddnhnoseofudeR4sLbGD"
     }
 ]
