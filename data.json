@@ -21699,15 +21699,6 @@
         "CMS_URL":"N\/A"
     },
     {
-        "Product":"Klaviyo",
-        "Rating":4.5,
-        "Dateline":"2023-01-19",
-        "URL":"https:\/\/www.techradar.com\/reviews\/klaviyo-review",
-        "Categories":"N\/A",
-        "Author":"N\/A",
-        "CMS_URL":"N\/A"
-    },
-    {
         "Product":"Microsoft Adaptive Accessories",
         "Rating":4.5,
         "Dateline":"2023-01-18",
@@ -50067,15 +50058,6 @@
         "CMS_URL":"N\/A"
     },
     {
-        "Product":"Flodesk",
-        "Rating":4.0,
-        "Dateline":"2023-01-19",
-        "URL":"https:\/\/www.techradar.com\/reviews\/flodesk-review",
-        "Categories":"N\/A",
-        "Author":"N\/A",
-        "CMS_URL":"N\/A"
-    },
-    {
         "Product":"Razer Naga V2 Pro Gaming Mouse",
         "Rating":4.0,
         "Dateline":"2023-01-18",
@@ -50107,15 +50089,6 @@
         "Rating":4.0,
         "Dateline":"2023-01-17",
         "URL":"https:\/\/www.techradar.com\/reviews\/fire-emblem-engage-review-breathes-life-into-old-combat",
-        "Categories":"N\/A",
-        "Author":"N\/A",
-        "CMS_URL":"N\/A"
-    },
-    {
-        "Product":"Keap email marketing software",
-        "Rating":4.0,
-        "Dateline":"2023-01-17",
-        "URL":"https:\/\/www.techradar.com\/reviews\/keap",
         "Categories":"N\/A",
         "Author":"N\/A",
         "CMS_URL":"N\/A"
@@ -50197,24 +50170,6 @@
         "Rating":4.0,
         "Dateline":"2023-01-12",
         "URL":"https:\/\/www.techradar.com\/reviews\/ableton-live-11-review",
-        "Categories":"N\/A",
-        "Author":"N\/A",
-        "CMS_URL":"N\/A"
-    },
-    {
-        "Product":"Emma email marketing",
-        "Rating":4.0,
-        "Dateline":"2023-01-12",
-        "URL":"https:\/\/www.techradar.com\/reviews\/emma-email-marketing",
-        "Categories":"N\/A",
-        "Author":"N\/A",
-        "CMS_URL":"N\/A"
-    },
-    {
-        "Product":"Drip email marketing software",
-        "Rating":4.0,
-        "Dateline":"2023-01-12",
-        "URL":"https:\/\/www.techradar.com\/reviews\/drip",
         "Categories":"N\/A",
         "Author":"N\/A",
         "CMS_URL":"N\/A"
@@ -81333,6 +81288,168 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/FC2eo6L8s789VEWd8W33Dg"
     },
     {
+        "Product":"Norton 360 Deluxe",
+        "Rating":"4.5",
+        "Dateline":"2024-07-02",
+        "URL":"https:\/\/www.techradar.com\/pro\/norton-360-deluxe-review",
+        "Categories":"Pro,Malware,Norton",
+        "Author":"Mike Williams",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/AhwcfJxGtjRvaJP9Z4HPGM"
+    },
+    {
+        "Product":"Warhammer 40000: Dawn of War 4",
+        "Rating":"4.0",
+        "Dateline":"2026-11-30",
+        "URL":"https:\/\/www.techradar.com\/gaming\/warhammer-40000-dawn-of-war-4-review",
+        "Categories":"Gaming",
+        "Author":"Jules Gill",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/SUe2nLoFzc5iEUnSzqJFAh"
+    },
+    {
+        "Product":"Bluetti Bluetti Elite 100 Mini",
+        "Rating":"4.0",
+        "Dateline":"2026-11-30",
+        "URL":"https:\/\/www.techradar.com\/pro\/bluetti-elite-100-mini-review",
+        "Categories":"Pro",
+        "Author":"Brian Turner",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/pxUg4jmzD8jorMyzBEGAhH"
+    },
+    {
+        "Product":"Jackery Jackery Explorer 2000 Plus v2",
+        "Rating":"3.5",
+        "Dateline":"2026-11-30",
+        "URL":"https:\/\/www.techradar.com\/pro\/jackery-explorer-2000-plus-v2-review-with-battery-pack-2000",
+        "Categories":"Pro",
+        "Author":"Jack Laurent",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/cFf3aacPvGGNjfbdajfB6U"
+    },
+    {
+        "Product":"[FLAG] Nintendo Pikmin 4 Switch 2 Edition + Dandori academy",
+        "Rating":"4.0",
+        "Dateline":"2026-11-29",
+        "URL":"https:\/\/www.techradar.com\/gaming\/pikmin-4-switch-2-edition-dandori-academy-review",
+        "Categories":"Gaming,Legend of Zelda",
+        "Author":"Josephine Watson",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/bBzaVwwsvBRrdNvthAhDcb"
+    },
+    {
+        "Product":"Portable Power Stations",
+        "Rating":"3.0",
+        "Dateline":"2026-11-24",
+        "URL":"https:\/\/www.techradar.com\/pro\/aferiy-p310-review",
+        "Categories":"Pro",
+        "Author":"Jack Laurent",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/LQaFtiyfgmdGNdxdsRh8G3"
+    },
+    {
+        "Product":"Logitech G316 X",
+        "Rating":"4.5",
+        "Dateline":"2026-11-24",
+        "URL":"https:\/\/www.techradar.com\/computing\/keyboards\/glorious-gmmk-eternal-review",
+        "Categories":"Keyboards,Computing,Peripherals & Accessories",
+        "Author":"Christian Guyton",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JrDSsctHEA6kd22S9XB2hE"
+    },
+    {
+        "Product":"Mondo Robotics Beni",
+        "Rating":"4.0",
+        "Dateline":"2026-11-24",
+        "URL":"https:\/\/www.techradar.com\/science\/robotics\/mondo-robotics-beni-review",
+        "Categories":"Robotics,Science",
+        "Author":"Lance Ulanoff",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ZqRSmaCrsEbiEjAdtAQSZP"
+    },
+    {
+        "Product":"Corsair Sabre V3 Pro Ultralight Wireless",
+        "Rating":"3.0",
+        "Dateline":"2026-11-24",
+        "URL":"https:\/\/www.techradar.com\/computing\/mice\/corsair-sabre-v3-pro-ultralight-wireless-review",
+        "Categories":"Mice,Gaming Accessories,Computing,Peripherals & Accessories,Gaming",
+        "Author":"Christian Guyton",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/kS52mZDwXdAh6vspuhP8UX"
+    },
+    {
+        "Product":"ASUS ProArt GR1X",
+        "Rating":"4.5",
+        "Dateline":"2026-12-04",
+        "URL":"https:\/\/www.techradar.com\/pro\/asus-proart-gr1x-nvidia-rtx-spark-mini-pc-review",
+        "Categories":"Pro,Nvidia",
+        "Author":"Reece Bithrey",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/XUc5HB2MGXctUG7CPBbzz4"
+    },
+    {
+        "Product":"Dreamhost",
+        "Rating":"4.0",
+        "Dateline":"2026-12-03",
+        "URL":"https:\/\/www.techradar.com\/pro\/website-building\/dreamhost-vps-hosting-review",
+        "Categories":"Website Building,Pro,AI,WordPress",
+        "Author":"Mirza Bahic",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/29DFaeUEBsQtyjHfQfV4wg"
+    },
+    {
+        "Product":"Holiday.com Holiday.com",
+        "Rating":"4.0",
+        "Dateline":"2026-12-03",
+        "URL":"https:\/\/www.techradar.com\/pro\/holiday-com-esim-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/uPt4FqHeD2Hjusso5ZQEAQ"
+    },
+    {
+        "Product":"Onepage Onepage",
+        "Rating":"4.0",
+        "Dateline":"2026-12-03",
+        "URL":"https:\/\/www.techradar.com\/pro\/website-building\/onepage-website-builder-review",
+        "Categories":"Website Building,Pro",
+        "Author":"Barclay Ballard",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JA9zaqxagqdaYfaesQhcWk"
+    },
+    {
+        "Product":"Flodesk Flodesk",
+        "Rating":"4.5",
+        "Dateline":"2023-01-19",
+        "URL":"https:\/\/www.techradar.com\/reviews\/flodesk-review",
+        "Categories":"Software & Services,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/wL9SUPS8aZ724VT3yAWsfQ"
+    },
+    {
+        "Product":"Klaviyo Klaviyo",
+        "Rating":"4.5",
+        "Dateline":"2023-01-19",
+        "URL":"https:\/\/www.techradar.com\/reviews\/klaviyo-review",
+        "Categories":"Software & Services,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Cq3awzYQWym3uWbbFyaz9H"
+    },
+    {
+        "Product":"Keap Email Marketing",
+        "Rating":"4.0",
+        "Dateline":"2020-07-27",
+        "URL":"https:\/\/www.techradar.com\/reviews\/keap",
+        "Categories":"Software & Services,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/nYMT7X2piRPGgotxWr5WgG"
+    },
+    {
+        "Product":"Emma Email marketing",
+        "Rating":"4.0",
+        "Dateline":"2022-04-12",
+        "URL":"https:\/\/www.techradar.com\/reviews\/emma-email-marketing",
+        "Categories":"Software & Services,Pro",
+        "Author":"Jonas P. DeMuro",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/wJkhhCbAok4AxYXWAGbcJ"
+    },
+    {
+        "Product":"Drip Email",
+        "Rating":"4.0",
+        "Dateline":"2020-07-16",
+        "URL":"https:\/\/www.techradar.com\/reviews\/drip",
+        "Categories":"Software & Services,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vTs8R54xCfEsujyRZ8nviA"
+    },
+    {
         "Product":"Samsung Galaxy Tab S12 Ultra",
         "Rating":"4.0",
         "Dateline":"2026-12-02",
@@ -81520,86 +81637,5 @@
         "Categories":"Pro,Malware,ExpressVPN,NordVPN",
         "Author":"Mike Williams",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/6Rg4PMfuXxswvRpckAWyPN"
-    },
-    {
-        "Product":"Norton 360 Deluxe",
-        "Rating":"4.5",
-        "Dateline":"2024-07-02",
-        "URL":"https:\/\/www.techradar.com\/pro\/norton-360-deluxe-review",
-        "Categories":"Pro,Malware,Norton",
-        "Author":"Mike Williams",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/AhwcfJxGtjRvaJP9Z4HPGM"
-    },
-    {
-        "Product":"Warhammer 40000: Dawn of War 4",
-        "Rating":"4.0",
-        "Dateline":"2026-11-30",
-        "URL":"https:\/\/www.techradar.com\/gaming\/warhammer-40000-dawn-of-war-4-review",
-        "Categories":"Gaming",
-        "Author":"Jules Gill",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/SUe2nLoFzc5iEUnSzqJFAh"
-    },
-    {
-        "Product":"Bluetti Bluetti Elite 100 Mini",
-        "Rating":"4.0",
-        "Dateline":"2026-11-30",
-        "URL":"https:\/\/www.techradar.com\/pro\/bluetti-elite-100-mini-review",
-        "Categories":"Pro",
-        "Author":"Brian Turner",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/pxUg4jmzD8jorMyzBEGAhH"
-    },
-    {
-        "Product":"Jackery Jackery Explorer 2000 Plus v2",
-        "Rating":"3.5",
-        "Dateline":"2026-11-30",
-        "URL":"https:\/\/www.techradar.com\/pro\/jackery-explorer-2000-plus-v2-review-with-battery-pack-2000",
-        "Categories":"Pro",
-        "Author":"Jack Laurent",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/cFf3aacPvGGNjfbdajfB6U"
-    },
-    {
-        "Product":"[FLAG] Nintendo Pikmin 4 Switch 2 Edition + Dandori academy",
-        "Rating":"4.0",
-        "Dateline":"2026-11-29",
-        "URL":"https:\/\/www.techradar.com\/gaming\/pikmin-4-switch-2-edition-dandori-academy-review",
-        "Categories":"Gaming,Legend of Zelda",
-        "Author":"Josephine Watson",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/bBzaVwwsvBRrdNvthAhDcb"
-    },
-    {
-        "Product":"Portable Power Stations",
-        "Rating":"3.0",
-        "Dateline":"2026-11-24",
-        "URL":"https:\/\/www.techradar.com\/pro\/aferiy-p310-review",
-        "Categories":"Pro",
-        "Author":"Jack Laurent",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/LQaFtiyfgmdGNdxdsRh8G3"
-    },
-    {
-        "Product":"Logitech G316 X",
-        "Rating":"4.5",
-        "Dateline":"2026-11-24",
-        "URL":"https:\/\/www.techradar.com\/computing\/keyboards\/glorious-gmmk-eternal-review",
-        "Categories":"Keyboards,Computing,Peripherals & Accessories",
-        "Author":"Christian Guyton",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JrDSsctHEA6kd22S9XB2hE"
-    },
-    {
-        "Product":"Mondo Robotics Beni",
-        "Rating":"4.0",
-        "Dateline":"2026-11-24",
-        "URL":"https:\/\/www.techradar.com\/science\/robotics\/mondo-robotics-beni-review",
-        "Categories":"Robotics,Science",
-        "Author":"Lance Ulanoff",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ZqRSmaCrsEbiEjAdtAQSZP"
-    },
-    {
-        "Product":"Corsair Sabre V3 Pro Ultralight Wireless",
-        "Rating":"3.0",
-        "Dateline":"2026-11-24",
-        "URL":"https:\/\/www.techradar.com\/computing\/mice\/corsair-sabre-v3-pro-ultralight-wireless-review",
-        "Categories":"Mice,Gaming Accessories,Computing,Peripherals & Accessories,Gaming",
-        "Author":"Christian Guyton",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/kS52mZDwXdAh6vspuhP8UX"
     }
 ]
