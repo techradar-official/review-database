@@ -44892,15 +44892,6 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/nAGKE3njD6cVhmP6mBYdCn"
     },
     {
-        "Product":"PDFgear",
-        "Rating":4.0,
-        "Dateline":"2024-02-06",
-        "URL":"https:\/\/www.techradar.com\/pro\/software-services\/pdfgear-review",
-        "Categories":"Software services,Pro",
-        "Author":"Steve Paris",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/sctmK7CDuPHXhq8hzzTE4f"
-    },
-    {
         "Product":"Naenka Runner Diver",
         "Rating":4.0,
         "Dateline":"2024-02-06",
@@ -81486,6 +81477,168 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/6Rg4PMfuXxswvRpckAWyPN"
     },
     {
+        "Product":"VZMore VZMore iX9 Max",
+        "Rating":"4.0",
+        "Dateline":"2026-12-05",
+        "URL":"https:\/\/www.techradar.com\/pro\/vzmore-ix9-max-mini-pc-review",
+        "Categories":"Pro",
+        "Author":"Alastair Jennings",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/EYKQqECB9xaddwb8CdoG4X"
+    },
+    {
+        "Product":"Drip Email",
+        "Rating":"4.0",
+        "Dateline":"2020-07-16",
+        "URL":"https:\/\/www.techradar.com\/reviews\/drip",
+        "Categories":"Software & Services,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vTs8R54xCfEsujyRZ8nviA"
+    },
+    {
+        "Product":"Samsung Galaxy Tab S12 Ultra",
+        "Rating":"4.0",
+        "Dateline":"2026-12-02",
+        "URL":"https:\/\/www.techradar.com\/tablets\/samsung-galaxy-tab-s12-ultra-review",
+        "Categories":"Tablets,Samsung",
+        "Author":"Hamish Hector",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/isw86t88NomyasQDZwpTAd"
+    },
+    {
+        "Product":"Dreamhost Remixer AI Website Builder",
+        "Rating":"4.5",
+        "Dateline":"2026-12-02",
+        "URL":"https:\/\/www.techradar.com\/pro\/website-building\/dreamhost-remixer-website-builder-review",
+        "Categories":"Website Building,Pro,AI",
+        "Author":"Barclay Ballard",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mppdmMyehkifR7ruPSQgd4"
+    },
+    {
+        "Product":"GoDaddy",
+        "Rating":"4.0",
+        "Dateline":"2020-09-04",
+        "URL":"https:\/\/www.techradar.com\/reviews\/godaddy",
+        "Categories":"Website Hosting,Pro,GoDaddy",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/p8wPei5UoeHfmQZY2fzvAg"
+    },
+    {
+        "Product":"A2 Hosting",
+        "Rating":"4.0",
+        "Dateline":"2022-10-26",
+        "URL":"https:\/\/www.techradar.com\/reviews\/a2-hosting",
+        "Categories":"Website Hosting,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JXLbsh69WcXvhJ5uvhdoZT"
+    },
+    {
+        "Product":"Zoho Campaigns",
+        "Rating":"4.0",
+        "Dateline":"2022-05-10",
+        "URL":"https:\/\/www.techradar.com\/reviews\/zoho-campaigns",
+        "Categories":"Software & Services,Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/tiRxCCccRt77tM7teQjsfL"
+    },
+    {
+        "Product":"Bluehost",
+        "Rating":"3.5",
+        "Dateline":"2024-07-29",
+        "URL":"https:\/\/www.techradar.com\/pro\/bluehost-email-review",
+        "Categories":"Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/qX3ZnHKwc9Atxys8P6DK28"
+    },
+    {
+        "Product":"ScalaHosting Business Email",
+        "Rating":"4.0",
+        "Dateline":"2024-07-30",
+        "URL":"https:\/\/www.techradar.com\/pro\/scalahosting-email-review",
+        "Categories":"Pro",
+        "Author":"Pawan Singh",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/KdkKHnPRQ2qUcd6dc6e86V"
+    },
+    {
+        "Product":"asus rog xbox ally x20",
+        "Rating":"4.5",
+        "Dateline":"2026-12-02",
+        "URL":"https:\/\/www.techradar.com\/gaming\/consoles-pc\/asus-rog-xbox-ally-x20-review",
+        "Categories":"Consoles & PC,Xbox,Gaming",
+        "Author":"Matt Cabral",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/2FDmutXrGFcyswXQRTfcfP"
+    },
+    {
+        "Product":"Keurig Alta Single Serve Coffee & Espresso Maker",
+        "Rating":"4.5",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/home\/coffee-machines\/keurig-alta-review",
+        "Categories":"Coffee Machines,Home,Small Appliances",
+        "Author":"Cat Ellis",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/HwDmBaFF9LBwGDrTpkpaxJ"
+    },
+    {
+        "Product":"70mai 4K A900 Ultra Dash Cam",
+        "Rating":"4.0",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/vehicle-tech\/dash-cams\/the-range-topping-nextbase-622gw-dash-cam-boasts-excellent-4k-potential-and-its-worth-paying-a-bit-more-for",
+        "Categories":"Dash Cams,Vehicle Tech",
+        "Author":"Rob Clymo",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ykEppw54UpttFULmRumTT8"
+    },
+    {
+        "Product":"Oppo Enco X4",
+        "Rating":"3.5",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/audio\/earbuds-airpods\/opp-enco-x4-review",
+        "Categories":"Earbuds & Airpods,Audio,Headphones",
+        "Author":"Tom Bedford",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/YK2bxcGJF8Wowq2CHK7mwX"
+    },
+    {
+        "Product":"HP Smart Tank 7602 Printer",
+        "Rating":"4.0",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/pro\/hp-smart-tank-7603-ink-tank-printer-review",
+        "Categories":"Pro,HP",
+        "Author":"Jim Hill",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/FxHAZnzPw4ASs7yJqxEmBH"
+    },
+    {
+        "Product":"Slouch Task One",
+        "Rating":"4.0",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/pro\/slouch-task-one-office-chair-review",
+        "Categories":"Pro",
+        "Author":"Steve Clark",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/fReLJiinBddrasAPZnWrdZ"
+    },
+    {
+        "Product":"[FLAG] Baseus Baseus U2 Pro 3K Dual-Lens Solar Outdoor Security Camera",
+        "Rating":"4.0",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/home\/home-security\/baseus-u2-pro-review",
+        "Categories":"Home Security,Home,Smart Home",
+        "Author":"Chris Price",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/qyRiJqzvxVUn36qUGVvwfi"
+    },
+    {
+        "Product":"Kamatera Kamatera",
+        "Rating":"4.0",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/pro\/kamatera-vps-hosting-review",
+        "Categories":"Pro",
+        "Author":"Mirza Bahic",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/aENRNygPiDkLLhPnxasJcN"
+    },
+    {
+        "Product":"Hetzner Online",
+        "Rating":"4.0",
+        "Dateline":"2026-12-05",
+        "URL":"https:\/\/www.techradar.com\/pro\/hetzner-cloud-hosting-review",
+        "Categories":"Pro",
+        "Author":"Mirza Bahic",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/VGBY4YuvRpe5cF5p4jMyuZ"
+    },
+    {
         "Product":"JBL Cove M1",
         "Rating":"4.0",
         "Dateline":"2026-12-05",
@@ -81502,15 +81655,6 @@
         "Categories":"Pro,DJI",
         "Author":"Steve Clark",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Esc2BXB5bEu7BmQnzJEm4P"
-    },
-    {
-        "Product":"VZMore VZMore iX9 Max",
-        "Rating":"4.0",
-        "Dateline":"2026-12-05",
-        "URL":"https:\/\/www.techradar.com\/pro\/vzmore-ix9-max-mini-pc-review",
-        "Categories":"Pro",
-        "Author":"Alastair Jennings",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/EYKQqECB9xaddwb8CdoG4X"
     },
     {
         "Product":"ForexVPS ForexVPS",
@@ -81574,6 +81718,15 @@
         "Categories":"Pro",
         "Author":"Alastair Jennings",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ycbFqoYZCsFKN5xNMpdgsY"
+    },
+    {
+        "Product":"PDFgear PDFgear",
+        "Rating":"4.5",
+        "Dateline":"2024-02-06",
+        "URL":"https:\/\/www.techradar.com\/pro\/software-services\/pdfgear-review",
+        "Categories":"Software & Services,Pro",
+        "Author":"Steve Paris",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/sctmK7CDuPHXhq8hzzTE4f"
     },
     {
         "Product":"Nicepage Nicepage",
@@ -81673,86 +81826,5 @@
         "Categories":"Software & Services,Pro",
         "Author":"Jonas P. DeMuro",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/wJkhhCbAok4AxYXWAGbcJ"
-    },
-    {
-        "Product":"Drip Email",
-        "Rating":"4.0",
-        "Dateline":"2020-07-16",
-        "URL":"https:\/\/www.techradar.com\/reviews\/drip",
-        "Categories":"Software & Services,Pro",
-        "Author":"Pawan Singh",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vTs8R54xCfEsujyRZ8nviA"
-    },
-    {
-        "Product":"Samsung Galaxy Tab S12 Ultra",
-        "Rating":"4.0",
-        "Dateline":"2026-12-02",
-        "URL":"https:\/\/www.techradar.com\/tablets\/samsung-galaxy-tab-s12-ultra-review",
-        "Categories":"Tablets,Samsung",
-        "Author":"Hamish Hector",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/isw86t88NomyasQDZwpTAd"
-    },
-    {
-        "Product":"Dreamhost Remixer AI Website Builder",
-        "Rating":"4.5",
-        "Dateline":"2026-12-02",
-        "URL":"https:\/\/www.techradar.com\/pro\/website-building\/dreamhost-remixer-website-builder-review",
-        "Categories":"Website Building,Pro,AI",
-        "Author":"Barclay Ballard",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mppdmMyehkifR7ruPSQgd4"
-    },
-    {
-        "Product":"GoDaddy",
-        "Rating":"4.0",
-        "Dateline":"2020-09-04",
-        "URL":"https:\/\/www.techradar.com\/reviews\/godaddy",
-        "Categories":"Website Hosting,Pro,GoDaddy",
-        "Author":"Pawan Singh",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/p8wPei5UoeHfmQZY2fzvAg"
-    },
-    {
-        "Product":"A2 Hosting",
-        "Rating":"4.0",
-        "Dateline":"2022-10-26",
-        "URL":"https:\/\/www.techradar.com\/reviews\/a2-hosting",
-        "Categories":"Website Hosting,Pro",
-        "Author":"Pawan Singh",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JXLbsh69WcXvhJ5uvhdoZT"
-    },
-    {
-        "Product":"Zoho Campaigns",
-        "Rating":"4.0",
-        "Dateline":"2022-05-10",
-        "URL":"https:\/\/www.techradar.com\/reviews\/zoho-campaigns",
-        "Categories":"Software & Services,Pro",
-        "Author":"Pawan Singh",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/tiRxCCccRt77tM7teQjsfL"
-    },
-    {
-        "Product":"Bluehost",
-        "Rating":"3.5",
-        "Dateline":"2024-07-29",
-        "URL":"https:\/\/www.techradar.com\/pro\/bluehost-email-review",
-        "Categories":"Pro",
-        "Author":"Pawan Singh",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/qX3ZnHKwc9Atxys8P6DK28"
-    },
-    {
-        "Product":"ScalaHosting Business Email",
-        "Rating":"4.0",
-        "Dateline":"2024-07-30",
-        "URL":"https:\/\/www.techradar.com\/pro\/scalahosting-email-review",
-        "Categories":"Pro",
-        "Author":"Pawan Singh",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/KdkKHnPRQ2qUcd6dc6e86V"
-    },
-    {
-        "Product":"asus rog xbox ally x20",
-        "Rating":"4.5",
-        "Dateline":"2026-12-02",
-        "URL":"https:\/\/www.techradar.com\/gaming\/consoles-pc\/asus-rog-xbox-ally-x20-review",
-        "Categories":"Consoles & PC,Xbox,Gaming",
-        "Author":"Matt Cabral",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/2FDmutXrGFcyswXQRTfcfP"
     }
 ]
