@@ -81675,6 +81675,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/RtFNbu62s33rH3BH3gwEgh"
     },
     {
+        "Product":"Cloudways DigitalOcean",
+        "Rating":"4.5",
+        "Dateline":"2026-12-04",
+        "URL":"https:\/\/www.techradar.com\/pro\/digitalocean-vps-hosting-review",
+        "Categories":"Pro",
+        "Author":"Mirza Bahic",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yeHBztKAeJDx9BZuyhSPwQ"
+    },
+    {
+        "Product":"Gentle Monster Gentle Monster Intelligent Eyewear",
+        "Rating":"4.5",
+        "Dateline":"2026-12-10",
+        "URL":"https:\/\/www.techradar.com\/ai-platforms-assistants\/gemini\/samsung-intelligent-eyewear-review",
+        "Categories":"Gemini,AI Platforms & Assistants,AI,Google",
+        "Author":"Lance Ulanoff",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yreYU9nc4iFRA57b7dXrEf"
+    },
+    {
         "Product":"Rega Replay",
         "Rating":"5.0",
         "Dateline":"2026-12-09",
@@ -81810,15 +81828,6 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/HwDmBaFF9LBwGDrTpkpaxJ"
     },
     {
-        "Product":"Nextbase 622GW 4K Nextbase 622GW 4K",
-        "Rating":"4.0",
-        "Dateline":"2026-12-06",
-        "URL":"https:\/\/www.techradar.com\/vehicle-tech\/dash-cams\/the-range-topping-nextbase-622gw-dash-cam-boasts-excellent-4k-potential-and-its-worth-paying-a-bit-more-for",
-        "Categories":"Dash Cams,Vehicle Tech",
-        "Author":"Rob Clymo",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ykEppw54UpttFULmRumTT8"
-    },
-    {
         "Product":"Oppo Enco X4",
         "Rating":"3.5",
         "Dateline":"2026-12-06",
@@ -81826,6 +81835,15 @@
         "Categories":"Earbuds & Airpods,Audio,Headphones",
         "Author":"Tom Bedford",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/YK2bxcGJF8Wowq2CHK7mwX"
+    },
+    {
+        "Product":"Nextbase 622GW 4K Nextbase 622GW 4K",
+        "Rating":"4.0",
+        "Dateline":"2026-12-06",
+        "URL":"https:\/\/www.techradar.com\/vehicle-tech\/dash-cams\/the-range-topping-nextbase-622gw-dash-cam-boasts-excellent-4k-potential-and-its-worth-paying-a-bit-more-for",
+        "Categories":"Dash Cams,Vehicle Tech",
+        "Author":"Rob Clymo",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ykEppw54UpttFULmRumTT8"
     },
     {
         "Product":"HP Smart Tank 7602 Printer",
@@ -81934,14 +81952,5 @@
         "Categories":"Pro,Samsung",
         "Author":"Alastair Jennings",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/eWejf8GGQCf4qcJChqnBGC"
-    },
-    {
-        "Product":"Cloudways DigitalOcean",
-        "Rating":"4.5",
-        "Dateline":"2026-12-04",
-        "URL":"https:\/\/www.techradar.com\/pro\/digitalocean-vps-hosting-review",
-        "Categories":"Pro",
-        "Author":"Mirza Bahic",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yeHBztKAeJDx9BZuyhSPwQ"
     }
 ]
