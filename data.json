@@ -81756,6 +81756,78 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/iqiqpPmUUPwZ4qYJGGNgmH"
     },
     {
+        "Product":"Evernote",
+        "Rating":"4.5",
+        "Dateline":"2022-07-25",
+        "URL":"https:\/\/www.techradar.com\/reviews\/evernote",
+        "Categories":"Software & Services,Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yGK3JogT7nJ2jevw8zpEvX"
+    },
+    {
+        "Product":"HEDD HEDDphone DX",
+        "Rating":"5.0",
+        "Dateline":"2026-12-07",
+        "URL":"https:\/\/www.techradar.com\/audio\/headphones\/hedd-heddphone-dx-review",
+        "Categories":"Headphones,Audio",
+        "Author":"James Grimshaw",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/5usPvs86VDvh4EuM9HFrvF"
+    },
+    {
+        "Product":"UpCloud UpCloud",
+        "Rating":"4.0",
+        "Dateline":"2026-12-07",
+        "URL":"https:\/\/www.techradar.com\/pro\/upcloud-vps-hosting-review",
+        "Categories":"Pro",
+        "Author":"Mirza Bahic",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/gFZwG4kxm6QPG56s9WcH2Z"
+    },
+    {
+        "Product":"Lenovo LOQ Essentials 15 Gen 11",
+        "Rating":"2.0",
+        "Dateline":"2026-12-07",
+        "URL":"https:\/\/www.techradar.com\/computing\/laptops\/lenovo-loq-essential-gen-11",
+        "Categories":"Gaming Laptops,Laptops,PC Gaming,Computing,Gaming Computers,Gaming,Consoles & PC,Lenovo",
+        "Author":"Jasmine Mannan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/cb3CitsqugkBzjnT3N65Ca"
+    },
+    {
+        "Product":"Motorola Edge 70 Plus",
+        "Rating":"3.5",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/phones\/motorola-phones\/motorola-edge-70-plus-review",
+        "Categories":"Motorola Phones,Phones",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9iVcHbzLDjNhrtVQZbmcTG"
+    },
+    {
+        "Product":"Samsung Music Studio 7 HW-LS70H",
+        "Rating":"4.5",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/audio\/wireless-bluetooth-speakers\/samsung-music-studio-7-review",
+        "Categories":"Wireless & Bluetooth Speakers,Multi Room,Audio,Hi Fi,Samsung,Hi res audio,Dolby Atmos",
+        "Author":"John Archer",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mWmj5gkkpHk5ynY2YwPUx8"
+    },
+    {
+        "Product":"Warhammer 40000 Boltgun 2",
+        "Rating":"4.0",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/gaming\/warhammer-40-000-boltgun-ii-review",
+        "Categories":"Consoles & PC,Gaming",
+        "Author":"Christian Guyton",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Qwo3264BrdkjzdYCARvf9P"
+    },
+    {
+        "Product":"HyperX Cloud Alpha Air",
+        "Rating":"4.0",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/gaming\/gaming-accessories\/hyperx-cloud-alpha-air-review",
+        "Categories":"Gaming Accessories,Gaming",
+        "Author":"Lewis Maddison",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/TCe6SciVJkgPNBaQCW5CVC"
+    },
+    {
         "Product":"Bose Noise Cancelling Wired Earbuds",
         "Rating":"4.5",
         "Dateline":"2026-12-12",
@@ -81808,15 +81880,6 @@
         "Categories":"Software & Services,Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/WZDZBrdEicXB4HyTr9S5ob"
-    },
-    {
-        "Product":"Evernote",
-        "Rating":"4.5",
-        "Dateline":"2022-07-25",
-        "URL":"https:\/\/www.techradar.com\/reviews\/evernote",
-        "Categories":"Software & Services,Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yGK3JogT7nJ2jevw8zpEvX"
     },
     {
         "Product":"Zoho Projects",
@@ -81997,32 +82060,5 @@
         "Categories":"Laptops,Windows Laptops,Computing,Samsung",
         "Author":"Lewis Maddison",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/grDwhywidNYBv9JTqZ6Po5"
-    },
-    {
-        "Product":"HEDD HEDDphone DX",
-        "Rating":"5.0",
-        "Dateline":"2026-12-07",
-        "URL":"https:\/\/www.techradar.com\/audio\/headphones\/hedd-heddphone-dx-review",
-        "Categories":"Headphones,Audio",
-        "Author":"James Grimshaw",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/5usPvs86VDvh4EuM9HFrvF"
-    },
-    {
-        "Product":"UpCloud UpCloud",
-        "Rating":"4.0",
-        "Dateline":"2026-12-07",
-        "URL":"https:\/\/www.techradar.com\/pro\/upcloud-vps-hosting-review",
-        "Categories":"Pro",
-        "Author":"Mirza Bahic",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/gFZwG4kxm6QPG56s9WcH2Z"
-    },
-    {
-        "Product":"Lenovo LOQ Essentials 15 Gen 11",
-        "Rating":"2.0",
-        "Dateline":"2026-12-07",
-        "URL":"https:\/\/www.techradar.com\/computing\/laptops\/lenovo-loq-essential-gen-11",
-        "Categories":"Gaming Laptops,Laptops,PC Gaming,Computing,Gaming Computers,Gaming,Consoles & PC,Lenovo",
-        "Author":"Jasmine Mannan",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/cb3CitsqugkBzjnT3N65Ca"
     }
 ]
