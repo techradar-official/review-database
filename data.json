@@ -40122,15 +40122,6 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/kZGobe976zdBDM3G9TZdHG"
     },
     {
-        "Product":"Bitdefender Antivirus Free",
-        "Rating":4.0,
-        "Dateline":"2024-09-18",
-        "URL":"https:\/\/www.techradar.com\/pro\/bitdefender-antivirus-free-review",
-        "Categories":"N\/A",
-        "Author":"Mike Williams",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/N6ur88muFeyYABckgT54zP"
-    },
-    {
         "Product":"Netgear Nighthawk RS300",
         "Rating":4.0,
         "Dateline":"2024-09-17",
@@ -81837,6 +81828,105 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/grDwhywidNYBv9JTqZ6Po5"
     },
     {
+        "Product":"Motorola Edge 70 Plus",
+        "Rating":"3.5",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/phones\/motorola-phones\/motorola-edge-70-plus-review",
+        "Categories":"Motorola Phones,Phones",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9iVcHbzLDjNhrtVQZbmcTG"
+    },
+    {
+        "Product":"Asana Asana",
+        "Rating":"4.5",
+        "Dateline":"2022-02-25",
+        "URL":"https:\/\/www.techradar.com\/reviews\/asana",
+        "Categories":"Software & Services,Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/hqSveiqsRb8smCoM7Q9PQL"
+    },
+    {
+        "Product":"Slack",
+        "Rating":"4.5",
+        "Dateline":"2020-05-04",
+        "URL":"https:\/\/www.techradar.com\/reviews\/slack",
+        "Categories":"Software & Services,Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9TuMdTKWDWNpGFmKzA9YFb"
+    },
+    {
+        "Product":"Turtle Beach Command Series MC5",
+        "Rating":"3.5",
+        "Dateline":"2026-12-11",
+        "URL":"https:\/\/www.techradar.com\/computing\/mice\/turtle-beach-command-series-mc5-review",
+        "Categories":"Mice,Computing,Peripherals & Accessories",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/bpbPdT3XT6WfxK4nz2d6rh"
+    },
+    {
+        "Product":"Gentle Monster Gentle Monster Intelligent Eyewear",
+        "Rating":"4.5",
+        "Dateline":"2026-12-10",
+        "URL":"https:\/\/www.techradar.com\/ai-platforms-assistants\/gemini\/samsung-intelligent-eyewear-review",
+        "Categories":"Gemini,AI Platforms & Assistants,AI,Google",
+        "Author":"Lance Ulanoff",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yreYU9nc4iFRA57b7dXrEf"
+    },
+    {
+        "Product":"Rega Replay",
+        "Rating":"5.0",
+        "Dateline":"2026-12-09",
+        "URL":"https:\/\/www.techradar.com\/audio\/turntables\/rega-sound-at-a-price-where-rega-hasnt-previously-been-a-part-of-the-conversation-oh-the-new-rega-replay-is-a-glorious-and-inexpensive-turntable",
+        "Categories":"Turntables,Audio,Hi Fi",
+        "Author":"Simon Lucas",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/wrkBDqHWW6xHGn7fSZ2tS8"
+    },
+    {
+        "Product":"T-Create Expert P34F",
+        "Rating":"4.5",
+        "Dateline":"2026-12-15",
+        "URL":"https:\/\/www.techradar.com\/pro\/t-create-expert-p34f-portable-ssd-review",
+        "Categories":"Pro,Apple",
+        "Author":"Alastair Jennings",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/7GEQBBZMNdrFpSiXkw5zWZ"
+    },
+    {
+        "Product":"MSI EdgeMesa N AI+",
+        "Rating":"4.5",
+        "Dateline":"2026-12-15",
+        "URL":"https:\/\/www.techradar.com\/pro\/msi-edgemesa-n-ai-mini-pc-review",
+        "Categories":"Pro,MSI,Nvidia",
+        "Author":"Alastair Jennings",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/DsD8kBiKvPd9KYb6XGSFQX"
+    },
+    {
+        "Product":"Simbyte eSIM",
+        "Rating":"4.0",
+        "Dateline":"2026-12-15",
+        "URL":"https:\/\/www.techradar.com\/pro\/simbye-esim-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9kqSrsaU6fZ6ttehdoRa5N"
+    },
+    {
+        "Product":"BuddySIm eSIM",
+        "Rating":"4.5",
+        "Dateline":"2026-12-15",
+        "URL":"https:\/\/www.techradar.com\/pro\/buddysim-esim-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/xD7QooFRBTQLC9Qte3DKeK"
+    },
+    {
+        "Product":"BitDefender Antivirus Free Edition",
+        "Rating":"4.0",
+        "Dateline":"2024-09-18",
+        "URL":"https:\/\/www.techradar.com\/pro\/bitdefender-antivirus-free-review",
+        "Categories":"Pro,Bitdefender",
+        "Author":"Mike Williams",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/N6ur88muFeyYABckgT54zP"
+    },
+    {
         "Product":"Honor Magic9 Pro Max",
         "Rating":"4.0",
         "Dateline":"2026-12-14",
@@ -81880,15 +81970,6 @@
         "Categories":"Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JNqZTFnFSU8JtoChQwoe4T"
-    },
-    {
-        "Product":"Motorola Edge 70 Plus",
-        "Rating":"3.5",
-        "Dateline":"2026-12-13",
-        "URL":"https:\/\/www.techradar.com\/phones\/motorola-phones\/motorola-edge-70-plus-review",
-        "Categories":"Motorola Phones,Phones",
-        "Author":"Harry Padoan",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9iVcHbzLDjNhrtVQZbmcTG"
     },
     {
         "Product":"Samsung Music Studio 7 HW-LS70H",
@@ -82060,50 +82141,5 @@
         "Categories":"Software & Services,Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/CFPTbaHcRAU2mQTbUXNaTV"
-    },
-    {
-        "Product":"Asana Asana",
-        "Rating":"4.5",
-        "Dateline":"2022-02-25",
-        "URL":"https:\/\/www.techradar.com\/reviews\/asana",
-        "Categories":"Software & Services,Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/hqSveiqsRb8smCoM7Q9PQL"
-    },
-    {
-        "Product":"Slack",
-        "Rating":"4.5",
-        "Dateline":"2020-05-04",
-        "URL":"https:\/\/www.techradar.com\/reviews\/slack",
-        "Categories":"Software & Services,Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9TuMdTKWDWNpGFmKzA9YFb"
-    },
-    {
-        "Product":"Turtle Beach Command Series MC5",
-        "Rating":"3.5",
-        "Dateline":"2026-12-11",
-        "URL":"https:\/\/www.techradar.com\/computing\/mice\/turtle-beach-command-series-mc5-review",
-        "Categories":"Mice,Computing,Peripherals & Accessories",
-        "Author":"Harry Padoan",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/bpbPdT3XT6WfxK4nz2d6rh"
-    },
-    {
-        "Product":"Gentle Monster Gentle Monster Intelligent Eyewear",
-        "Rating":"4.5",
-        "Dateline":"2026-12-10",
-        "URL":"https:\/\/www.techradar.com\/ai-platforms-assistants\/gemini\/samsung-intelligent-eyewear-review",
-        "Categories":"Gemini,AI Platforms & Assistants,AI,Google",
-        "Author":"Lance Ulanoff",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/yreYU9nc4iFRA57b7dXrEf"
-    },
-    {
-        "Product":"Rega Replay",
-        "Rating":"5.0",
-        "Dateline":"2026-12-09",
-        "URL":"https:\/\/www.techradar.com\/audio\/turntables\/rega-sound-at-a-price-where-rega-hasnt-previously-been-a-part-of-the-conversation-oh-the-new-rega-replay-is-a-glorious-and-inexpensive-turntable",
-        "Categories":"Turntables,Audio,Hi Fi",
-        "Author":"Simon Lucas",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/wrkBDqHWW6xHGn7fSZ2tS8"
     }
 ]
