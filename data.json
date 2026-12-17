@@ -81909,6 +81909,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/CFPTbaHcRAU2mQTbUXNaTV"
     },
     {
+        "Product":"ClickUp ClickUp",
+        "Rating":"4.0",
+        "Dateline":"2023-08-21",
+        "URL":"https:\/\/www.techradar.com\/pro\/clickup-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/gdGANfcwiu4HCPzTnTSDz7"
+    },
+    {
+        "Product":"Simify eSIM",
+        "Rating":"4.0",
+        "Dateline":"2026-12-17",
+        "URL":"https:\/\/www.techradar.com\/pro\/simify-esim-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/v6o8ZBuWrn32ofNHLcLasD"
+    },
+    {
         "Product":"EnGenius EnGenius ECW515",
         "Rating":"3.5",
         "Dateline":"2026-12-16",
@@ -82168,14 +82186,5 @@
         "Categories":"Software & Services,Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ipQGHr4QgJrQTWhwJ9rMiU"
-    },
-    {
-        "Product":"ClickUp ClickUp",
-        "Rating":"4.0",
-        "Dateline":"2023-08-21",
-        "URL":"https:\/\/www.techradar.com\/pro\/clickup-review",
-        "Categories":"Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/gdGANfcwiu4HCPzTnTSDz7"
     }
 ]
