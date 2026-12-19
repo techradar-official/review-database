@@ -81963,6 +81963,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/ipQGHr4QgJrQTWhwJ9rMiU"
     },
     {
+        "Product":"Obsidian note-taking app",
+        "Rating":"4.5",
+        "Dateline":"2022-08-04",
+        "URL":"https:\/\/www.techradar.com\/reviews\/obsidian",
+        "Categories":"Software & Services,Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/2Uja4j5MWijG3QSu3Hd9gF"
+    },
+    {
+        "Product":"Hisense PX4 Pro",
+        "Rating":"4.0",
+        "Dateline":"2026-12-19",
+        "URL":"https:\/\/www.techradar.com\/televisions\/projectors\/hisense-px4-pro-review",
+        "Categories":"Projectors,Televisions,Home Theater,Hisense",
+        "Author":"Mark Knapp",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/gBWFtvb8QTUhizJjnjHXC"
+    },
+    {
         "Product":"Moontel eSIM",
         "Rating":"3.5",
         "Dateline":"2026-12-18",
@@ -82222,14 +82240,5 @@
         "Categories":"Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/dUwEgtBkwPM2BerohZ3Gs3"
-    },
-    {
-        "Product":"Obsidian note-taking app",
-        "Rating":"4.5",
-        "Dateline":"2022-08-04",
-        "URL":"https:\/\/www.techradar.com\/reviews\/obsidian",
-        "Categories":"Software & Services,Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/2Uja4j5MWijG3QSu3Hd9gF"
     }
 ]
