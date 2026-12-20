@@ -81972,6 +81972,114 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/2Uja4j5MWijG3QSu3Hd9gF"
     },
     {
+        "Product":"Warhammer 40000 Boltgun 2",
+        "Rating":"4.0",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/gaming\/warhammer-40-000-boltgun-ii-review",
+        "Categories":"Consoles & PC,Gaming",
+        "Author":"Christian Guyton",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Qwo3264BrdkjzdYCARvf9P"
+    },
+    {
+        "Product":"HyperX Cloud Alpha Air",
+        "Rating":"4.0",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/gaming\/gaming-accessories\/hyperx-cloud-alpha-air-review",
+        "Categories":"Gaming Accessories,Gaming",
+        "Author":"Lewis Maddison",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/TCe6SciVJkgPNBaQCW5CVC"
+    },
+    {
+        "Product":"Bose Noise Cancelling Wired Earbuds",
+        "Rating":"4.5",
+        "Dateline":"2026-12-12",
+        "URL":"https:\/\/www.techradar.com\/audio\/earbuds-airpods\/bose-noise-cancelling-wired-earbuds-review",
+        "Categories":"Earbuds & Airpods,Audio,Headphones",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Rz3uDuH8KjgbeXsFPRQvKQ"
+    },
+    {
+        "Product":"Dyson Airsmooth",
+        "Rating":"4.5",
+        "Dateline":"2026-12-12",
+        "URL":"https:\/\/www.techradar.com\/home\/hair-care\/dyson-airsmooth-review",
+        "Categories":"Hair Care,Home,Small Appliances",
+        "Author":"Victoria Woollaston",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/k4RpuBbP97EsTkEJwbdgzN"
+    },
+    {
+        "Product":"Notion project management app",
+        "Rating":"4.5",
+        "Dateline":"2026-12-12",
+        "URL":"https:\/\/www.techradar.com\/pro\/notion-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/nhxQ6iUFLMd8nTP796JN5S"
+    },
+    {
+        "Product":"Apple iCloud",
+        "Rating":"4.5",
+        "Dateline":"2026-12-11",
+        "URL":"https:\/\/www.techradar.com\/pro\/apple-notes-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/dUwEgtBkwPM2BerohZ3Gs3"
+    },
+    {
+        "Product":"Roborock F25 ACE PRO",
+        "Rating":"4.0",
+        "Dateline":"2026-12-20",
+        "URL":"https:\/\/www.techradar.com\/home\/vacuums\/roborock-f25-ace-pro-review",
+        "Categories":"Vacuums,Home,Small Appliances,Roborock",
+        "Author":"Alistair Charlton",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/8E978gvFKFpNB3wo6y8qcd"
+    },
+    {
+        "Product":"Bose Lifestyle Ultra Soundbar",
+        "Rating":"4.5",
+        "Dateline":"2026-12-20",
+        "URL":"https:\/\/www.techradar.com\/televisions\/soundbars\/bose-lifestyle-ultra-soundbar-review",
+        "Categories":"Soundbars,Televisions",
+        "Author":"Simon Lucas",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/bayvk5vcmvxF6e395PrxwW"
+    },
+    {
+        "Product":"Klipsch Flexus CORE 200 Soundbar",
+        "Rating":"4.0",
+        "Dateline":"2026-12-20",
+        "URL":"https:\/\/www.techradar.com\/televisions\/soundbars\/klipsch-flexus-core-200-review",
+        "Categories":"Soundbars,Televisions",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/fiW5iH57H6NSgrQeVDt4pB"
+    },
+    {
+        "Product":"Roberts Revere 300",
+        "Rating":"4.0",
+        "Dateline":"2026-12-19",
+        "URL":"https:\/\/www.techradar.com\/audio\/dab-radios\/roberts-revere-300-review",
+        "Categories":"DAB Radios,Audio,Hi Fi",
+        "Author":"Jen Allen",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/PMv3EsoRiRZJ8VJDJHNto8"
+    },
+    {
+        "Product":"Acer Predator Atlas 8",
+        "Rating":"4.0",
+        "Dateline":"2026-12-19",
+        "URL":"https:\/\/www.techradar.com\/computing\/gaming-pcs\/acer-predator-atlas-8",
+        "Categories":"Gaming PCs,Consoles & PC,Computing,Gaming Computers,Gaming",
+        "Author":"Matt Hanson",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/pMejZTt62yTKHSCLoZKw2L"
+    },
+    {
+        "Product":"Smeg MultiGrill",
+        "Rating":"4.5",
+        "Dateline":"2026-12-19",
+        "URL":"https:\/\/www.techradar.com\/home\/multi-cookers\/smeg-multigrill-review",
+        "Categories":"Multi Cookers,Home,Small Appliances",
+        "Author":"John McCann",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/8cpxae7S9whXrV7DLzuyrd"
+    },
+    {
         "Product":"Hisense PX4 Pro",
         "Rating":"4.0",
         "Dateline":"2026-12-19",
@@ -82186,59 +82294,5 @@
         "Categories":"Wireless & Bluetooth Speakers,Multi Room,Audio,Hi Fi,Samsung,Hi res audio,Dolby Atmos",
         "Author":"John Archer",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mWmj5gkkpHk5ynY2YwPUx8"
-    },
-    {
-        "Product":"Warhammer 40000 Boltgun 2",
-        "Rating":"4.0",
-        "Dateline":"2026-12-13",
-        "URL":"https:\/\/www.techradar.com\/gaming\/warhammer-40-000-boltgun-ii-review",
-        "Categories":"Consoles & PC,Gaming",
-        "Author":"Christian Guyton",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Qwo3264BrdkjzdYCARvf9P"
-    },
-    {
-        "Product":"HyperX Cloud Alpha Air",
-        "Rating":"4.0",
-        "Dateline":"2026-12-13",
-        "URL":"https:\/\/www.techradar.com\/gaming\/gaming-accessories\/hyperx-cloud-alpha-air-review",
-        "Categories":"Gaming Accessories,Gaming",
-        "Author":"Lewis Maddison",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/TCe6SciVJkgPNBaQCW5CVC"
-    },
-    {
-        "Product":"Bose Noise Cancelling Wired Earbuds",
-        "Rating":"4.5",
-        "Dateline":"2026-12-12",
-        "URL":"https:\/\/www.techradar.com\/audio\/earbuds-airpods\/bose-noise-cancelling-wired-earbuds-review",
-        "Categories":"Earbuds & Airpods,Audio,Headphones",
-        "Author":"Harry Padoan",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/Rz3uDuH8KjgbeXsFPRQvKQ"
-    },
-    {
-        "Product":"Dyson Airsmooth",
-        "Rating":"4.5",
-        "Dateline":"2026-12-12",
-        "URL":"https:\/\/www.techradar.com\/home\/hair-care\/dyson-airsmooth-review",
-        "Categories":"Hair Care,Home,Small Appliances",
-        "Author":"Victoria Woollaston",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/k4RpuBbP97EsTkEJwbdgzN"
-    },
-    {
-        "Product":"Notion project management app",
-        "Rating":"4.5",
-        "Dateline":"2026-12-12",
-        "URL":"https:\/\/www.techradar.com\/pro\/notion-review",
-        "Categories":"Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/nhxQ6iUFLMd8nTP796JN5S"
-    },
-    {
-        "Product":"Apple iCloud",
-        "Rating":"4.5",
-        "Dateline":"2026-12-11",
-        "URL":"https:\/\/www.techradar.com\/pro\/apple-notes-review",
-        "Categories":"Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/dUwEgtBkwPM2BerohZ3Gs3"
     }
 ]
