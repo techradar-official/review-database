@@ -82026,6 +82026,42 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/dUwEgtBkwPM2BerohZ3Gs3"
     },
     {
+        "Product":"Motorola Edge 70 Plus",
+        "Rating":"3.5",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/phones\/motorola-phones\/motorola-edge-70-plus-review",
+        "Categories":"Motorola Phones,Phones",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9iVcHbzLDjNhrtVQZbmcTG"
+    },
+    {
+        "Product":"Samsung Music Studio 7 HW-LS70H",
+        "Rating":"4.5",
+        "Dateline":"2026-12-13",
+        "URL":"https:\/\/www.techradar.com\/audio\/wireless-bluetooth-speakers\/samsung-music-studio-7-review",
+        "Categories":"Wireless & Bluetooth Speakers,Multi Room,Audio,Hi Fi,Samsung,Hi res audio,Dolby Atmos",
+        "Author":"John Archer",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mWmj5gkkpHk5ynY2YwPUx8"
+    },
+    {
+        "Product":"Jamo HYG 5",
+        "Rating":"3.5",
+        "Dateline":"2026-12-20",
+        "URL":"https:\/\/www.techradar.com\/audio\/wireless-bluetooth-speakers\/jamo-hyg-5-review",
+        "Categories":"Wireless & Bluetooth Speakers,Audio,Hi Fi",
+        "Author":"Simon Lucas",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/WUhZNELr6Rxx5KocrjsfCG"
+    },
+    {
+        "Product":"8BitDo Ultimate 3E",
+        "Rating":"4.0",
+        "Dateline":"2026-12-20",
+        "URL":"https:\/\/www.techradar.com\/gaming\/gaming-accessories\/8bitdo-ultimate-3e-review",
+        "Categories":"Gaming Accessories,PC Gaming,Xbox Series X,S,Mobile Gaming,Gaming,Consoles & PC,Xbox",
+        "Author":"Lewis Maddison",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/BpJMUyQY72QikRL3rU4sxa"
+    },
+    {
         "Product":"Roborock F25 ACE PRO",
         "Rating":"4.0",
         "Dateline":"2026-12-20",
@@ -82053,15 +82089,6 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/fiW5iH57H6NSgrQeVDt4pB"
     },
     {
-        "Product":"Roberts Revere 300",
-        "Rating":"4.0",
-        "Dateline":"2026-12-19",
-        "URL":"https:\/\/www.techradar.com\/audio\/dab-radios\/roberts-revere-300-review",
-        "Categories":"DAB Radios,Audio,Hi Fi",
-        "Author":"Jen Allen",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/PMv3EsoRiRZJ8VJDJHNto8"
-    },
-    {
         "Product":"Acer Predator Atlas 8",
         "Rating":"4.0",
         "Dateline":"2026-12-19",
@@ -82069,6 +82096,15 @@
         "Categories":"Gaming PCs,Consoles & PC,Computing,Gaming Computers,Gaming",
         "Author":"Matt Hanson",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/pMejZTt62yTKHSCLoZKw2L"
+    },
+    {
+        "Product":"Roberts Revere 300",
+        "Rating":"4.0",
+        "Dateline":"2026-12-19",
+        "URL":"https:\/\/www.techradar.com\/audio\/dab-radios\/roberts-revere-300-review",
+        "Categories":"DAB Radios,Audio,Hi Fi",
+        "Author":"Jen Allen",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/PMv3EsoRiRZJ8VJDJHNto8"
     },
     {
         "Product":"Smeg MultiGrill",
@@ -82276,23 +82312,5 @@
         "Categories":"Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/JNqZTFnFSU8JtoChQwoe4T"
-    },
-    {
-        "Product":"Motorola Edge 70 Plus",
-        "Rating":"3.5",
-        "Dateline":"2026-12-13",
-        "URL":"https:\/\/www.techradar.com\/phones\/motorola-phones\/motorola-edge-70-plus-review",
-        "Categories":"Motorola Phones,Phones",
-        "Author":"Harry Padoan",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/9iVcHbzLDjNhrtVQZbmcTG"
-    },
-    {
-        "Product":"Samsung Music Studio 7 HW-LS70H",
-        "Rating":"4.5",
-        "Dateline":"2026-12-13",
-        "URL":"https:\/\/www.techradar.com\/audio\/wireless-bluetooth-speakers\/samsung-music-studio-7-review",
-        "Categories":"Wireless & Bluetooth Speakers,Multi Room,Audio,Hi Fi,Samsung,Hi res audio,Dolby Atmos",
-        "Author":"John Archer",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mWmj5gkkpHk5ynY2YwPUx8"
     }
 ]
