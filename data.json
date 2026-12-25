@@ -82125,6 +82125,42 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/QkUFNLPLKsWiBiVcrZU7V5"
     },
     {
+        "Product":"Namecheap",
+        "Rating":"3.5",
+        "Dateline":"2026-12-16",
+        "URL":"https:\/\/www.techradar.com\/pro\/website-hosting\/namecheap-vps-hosting-review",
+        "Categories":"Website Hosting,Pro",
+        "Author":"Mirza Bahic",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/3NBNCbxNb6ij2jM5EQzWj8"
+    },
+    {
+        "Product":"Yesim eSIM",
+        "Rating":"4.5",
+        "Dateline":"2026-12-16",
+        "URL":"https:\/\/www.techradar.com\/pro\/yesim-esim-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/of9C87jHPJEBsyc6UogJJf"
+    },
+    {
+        "Product":"Nothing CMF Speaker M",
+        "Rating":"4.0",
+        "Dateline":"2026-12-24",
+        "URL":"https:\/\/www.techradar.com\/audio\/wireless-bluetooth-speakers\/cmf-speaker-m-review",
+        "Categories":"Wireless & Bluetooth Speakers,Audio,Hi Fi",
+        "Author":"Harry Padoan",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/AJUbqiLGuejaTxj9FNBWnX"
+    },
+    {
+        "Product":"Sony Xperia 1 VIII",
+        "Rating":"4.0",
+        "Dateline":"2026-12-24",
+        "URL":"https:\/\/www.techradar.com\/phones\/sony-xperia-phones\/sony-xperia-1-viii-review",
+        "Categories":"Sony Xperia Phones,Phones,Sony",
+        "Author":"Rob Dwiar",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/TXGwmvFYinb8hmAE4GeJfG"
+    },
+    {
         "Product":"Ecovacs Winbot W2 Pro Omni",
         "Rating":"4.5",
         "Dateline":"2026-12-24",
@@ -82375,23 +82411,5 @@
         "Categories":"Pro,Apple",
         "Author":"Mark Pickavance",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/oLszk5jqsv8CaKx8NZiwH6"
-    },
-    {
-        "Product":"Namecheap",
-        "Rating":"3.5",
-        "Dateline":"2026-12-16",
-        "URL":"https:\/\/www.techradar.com\/pro\/website-hosting\/namecheap-vps-hosting-review",
-        "Categories":"Website Hosting,Pro",
-        "Author":"Mirza Bahic",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/3NBNCbxNb6ij2jM5EQzWj8"
-    },
-    {
-        "Product":"Yesim eSIM",
-        "Rating":"4.5",
-        "Dateline":"2026-12-16",
-        "URL":"https:\/\/www.techradar.com\/pro\/yesim-esim-review",
-        "Categories":"Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/of9C87jHPJEBsyc6UogJJf"
     }
 ]
