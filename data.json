@@ -82296,15 +82296,6 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/fiW5iH57H6NSgrQeVDt4pB"
     },
     {
-        "Product":"Acer Predator Atlas 8",
-        "Rating":"4.0",
-        "Dateline":"2026-12-19",
-        "URL":"https:\/\/www.techradar.com\/computing\/gaming-pcs\/acer-predator-atlas-8",
-        "Categories":"Gaming PCs,Consoles & PC,Computing,Gaming Computers,Gaming",
-        "Author":"Matt Hanson",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/pMejZTt62yTKHSCLoZKw2L"
-    },
-    {
         "Product":"Roberts Revere 300",
         "Rating":"4.0",
         "Dateline":"2026-12-19",
@@ -82312,6 +82303,15 @@
         "Categories":"DAB Radios,Audio,Hi Fi",
         "Author":"Jen Allen",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/PMv3EsoRiRZJ8VJDJHNto8"
+    },
+    {
+        "Product":"Acer Predator Atlas 8",
+        "Rating":"4.0",
+        "Dateline":"2026-12-19",
+        "URL":"https:\/\/www.techradar.com\/computing\/gaming-pcs\/acer-predator-atlas-8",
+        "Categories":"Gaming PCs,Consoles & PC,Computing,Gaming Computers,Gaming",
+        "Author":"Matt Hanson",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/pMejZTt62yTKHSCLoZKw2L"
     },
     {
         "Product":"Smeg MultiGrill",
