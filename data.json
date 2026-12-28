@@ -82143,6 +82143,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/of9C87jHPJEBsyc6UogJJf"
     },
     {
+        "Product":"Lexar Muse",
+        "Rating":"3.5",
+        "Dateline":"2026-12-16",
+        "URL":"https:\/\/www.techradar.com\/pro\/lexar-muse-1tb-portable-ssd-review",
+        "Categories":"Pro,Apple",
+        "Author":"Mark Pickavance",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/oLszk5jqsv8CaKx8NZiwH6"
+    },
+    {
+        "Product":"Grell Audio OAE2",
+        "Rating":"4.5",
+        "Dateline":"2026-12-27",
+        "URL":"https:\/\/www.techradar.com\/audio\/headphones\/grell-audio-oae2-review",
+        "Categories":"Headphones,Audio",
+        "Author":"James Grimshaw",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/jK5Pmh9EfcMCbEjGi2uxre"
+    },
+    {
         "Product":"Nothing CMF Speaker M",
         "Rating":"4.0",
         "Dateline":"2026-12-24",
@@ -82402,14 +82420,5 @@
         "Categories":"Pro",
         "Author":"Jack Laurent",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vVrmNVxAUHMSFSwydMQJ8K"
-    },
-    {
-        "Product":"Lexar Muse",
-        "Rating":"3.5",
-        "Dateline":"2026-12-16",
-        "URL":"https:\/\/www.techradar.com\/pro\/lexar-muse-1tb-portable-ssd-review",
-        "Categories":"Pro,Apple",
-        "Author":"Mark Pickavance",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/oLszk5jqsv8CaKx8NZiwH6"
     }
 ]
