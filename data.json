@@ -82152,6 +82152,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/oLszk5jqsv8CaKx8NZiwH6"
     },
     {
+        "Product":"EnGenius EnGenius ECW515",
+        "Rating":"3.5",
+        "Dateline":"2026-12-16",
+        "URL":"https:\/\/www.techradar.com\/pro\/engenius-ecw515-wi-fi-7-wall-plate-access-point-review",
+        "Categories":"Pro",
+        "Author":"Jack Laurent",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vVrmNVxAUHMSFSwydMQJ8K"
+    },
+    {
+        "Product":"Corsair HS80 V2 Max",
+        "Rating":"3.0",
+        "Dateline":"2026-12-28",
+        "URL":"https:\/\/www.techradar.com\/gaming\/gaming-accessories\/corsair-hs80-v2-max-wireless-headset-review",
+        "Categories":"Gaming Accessories,Gaming",
+        "Author":"Kara Phillips",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/3emgwTWsmAnE8zePVjnpjY"
+    },
+    {
         "Product":"Grell Audio OAE2",
         "Rating":"4.5",
         "Dateline":"2026-12-27",
@@ -82411,14 +82429,5 @@
         "Categories":"Pro",
         "Author":"Stefan Ionescu",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/v6o8ZBuWrn32ofNHLcLasD"
-    },
-    {
-        "Product":"EnGenius EnGenius ECW515",
-        "Rating":"3.5",
-        "Dateline":"2026-12-16",
-        "URL":"https:\/\/www.techradar.com\/pro\/engenius-ecw515-wi-fi-7-wall-plate-access-point-review",
-        "Categories":"Pro",
-        "Author":"Jack Laurent",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vVrmNVxAUHMSFSwydMQJ8K"
     }
 ]
