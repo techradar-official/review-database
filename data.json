@@ -82161,6 +82161,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/vVrmNVxAUHMSFSwydMQJ8K"
     },
     {
+        "Product":"Simify eSIM",
+        "Rating":"4.0",
+        "Dateline":"2026-12-17",
+        "URL":"https:\/\/www.techradar.com\/pro\/simify-esim-review",
+        "Categories":"Pro",
+        "Author":"Stefan Ionescu",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/v6o8ZBuWrn32ofNHLcLasD"
+    },
+    {
+        "Product":"HoverAir Versa",
+        "Rating":"4.0",
+        "Dateline":"2026-12-30",
+        "URL":"https:\/\/www.techradar.com\/cameras\/i-tested-the-hoverair-versa-the-handheld-camera-that-transforms-into-a-drone-in-seconds-and-sadly-i-found-that-its-footage-stays-grounded",
+        "Categories":"Cameras",
+        "Author":"Sam Kieldsen",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/N94XWsZrLvyEWtT4nwEeJK"
+    },
+    {
         "Product":"Corsair HS80 V2 Max",
         "Rating":"3.0",
         "Dateline":"2026-12-28",
@@ -82420,14 +82438,5 @@
         "Categories":"Laptops,Chromebooks,Computing",
         "Author":"Christian Guyton",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/LWB5Pkc4MZiUEpK5fsMkrm"
-    },
-    {
-        "Product":"Simify eSIM",
-        "Rating":"4.0",
-        "Dateline":"2026-12-17",
-        "URL":"https:\/\/www.techradar.com\/pro\/simify-esim-review",
-        "Categories":"Pro",
-        "Author":"Stefan Ionescu",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/v6o8ZBuWrn32ofNHLcLasD"
     }
 ]
