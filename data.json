@@ -82170,6 +82170,24 @@
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/v6o8ZBuWrn32ofNHLcLasD"
     },
     {
+        "Product":"Asus Googlebook 14",
+        "Rating":"3.5",
+        "Dateline":"2026-12-17",
+        "URL":"https:\/\/www.techradar.com\/computing\/laptops\/asus-googlebook-14-review",
+        "Categories":"Laptops,Chromebooks,Computing",
+        "Author":"Christian Guyton",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/LWB5Pkc4MZiUEpK5fsMkrm"
+    },
+    {
+        "Product":"Pure Elan Sleep DAB Radio",
+        "Rating":"3.5",
+        "Dateline":"2026-12-30",
+        "URL":"https:\/\/www.techradar.com\/audio\/dab-radios\/pure-elan-sleep-dab-radio-review",
+        "Categories":"DAB Radios,Audio,Hi Fi",
+        "Author":"Jen Allen",
+        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/mS2ZhnfFucKV2pHgTVZTZh"
+    },
+    {
         "Product":"HoverAir Versa",
         "Rating":"4.0",
         "Dateline":"2026-12-30",
@@ -82429,14 +82447,5 @@
         "Categories":"Website Hosting,Pro",
         "Author":"Mirza Bahic",
         "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/STiogL2pyET8w6fmyeLQqe"
-    },
-    {
-        "Product":"Asus Googlebook 14",
-        "Rating":"3.5",
-        "Dateline":"2026-12-17",
-        "URL":"https:\/\/www.techradar.com\/computing\/laptops\/asus-googlebook-14-review",
-        "Categories":"Laptops,Chromebooks,Computing",
-        "Author":"Christian Guyton",
-        "CMS_URL":"https:\/\/proof.vanilla.tools\/techradar\/articles\/edit\/LWB5Pkc4MZiUEpK5fsMkrm"
     }
 ]
